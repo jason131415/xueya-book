@@ -83,7 +83,7 @@ Below: **Elder-friendly Settings** (live 3-tier font scaling, voice readout prev
 ## 5-Minute Quick Start
 
 ### Prerequisites
-- [Node.js](https://nodejs.org/) 22+
+- [Node.js](https://nodejs.org/) 24+ (required by Capacitor 9 CLI)
 - Optional (for local Android APK builds): Android Studio / JDK 21 + Android SDK
 
 ### 1. Clone & Start the Web App

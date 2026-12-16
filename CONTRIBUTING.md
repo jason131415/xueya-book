@@ -5,7 +5,7 @@ Thank you for your interest in contributing to **血压小本 (xueya-book)**!
 ## Development Setup
 
 ### Prerequisites
-- [Node.js](https://nodejs.org/) 22+
+- [Node.js](https://nodejs.org/) 24+ (required by Capacitor 9 CLI)
 - Optional (for Android APK builds): Android Studio / JDK 21 + Android SDK
 
 ### Quick Local Run

@@ -83,7 +83,7 @@ flowchart LR
 ## 5 分钟快速上手
 
 ### 环境要求
-- [Node.js](https://nodejs.org/) 22+（网页端开发与预览）
+- [Node.js](https://nodejs.org/) 24+（网页端开发与 Capacitor 9 CLI 同步）
 - 如需本地编译 Android APK，另需 Android Studio / JDK 21 与 Android SDK（也可直接通过本仓库 GitHub Actions 云端自动构建 APK）
 
 ### 第一步：克隆仓库并启动网页端
