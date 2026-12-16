@@ -1,0 +1,23 @@
+node_modules
+dist
+dist-ssr
+*.local
+.env
+.env.*
+
+# Android build caches, local SDK paths, and signing keys
+android/app/build
+android/app/release
+android/build
+android/.gradle
+android/.kotlin
+android/local.properties
+*.keystore
+*.jks
+*.apk
+*.aab
+
+# OS / Editor files
+.DS_Store
+Thumbs.db
+.idea/
